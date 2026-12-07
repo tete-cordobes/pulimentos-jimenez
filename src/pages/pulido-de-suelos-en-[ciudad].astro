@@ -7,7 +7,7 @@ import CTASection from "../components/CTASection.astro";
 import { citiesContent, type CityContent } from "../data/cities";
 import { townsContent } from "../data/towns";
 import { orderedServices } from "../data/services";
-import { site, whatsappHref } from "../config/site";
+import { site, whatsappHref, telHref } from "../config/site";
 
 export const prerender = true;
 
@@ -24,6 +24,8 @@ interface Props {
 }
 
 const { city } = Astro.props;
+const localOrder = ["pulir-marmol", "pulido-de-terrazo", "abrillantado-de-suelos", "pulido-de-hormigon", "pulido-de-escaleras", "pavimentos-epoxi", "barro-cocido-terracota"];
+const cityServices = city.slug === "cordoba" ? [...orderedServices].sort((a,b) => (localOrder.indexOf(a.slug) < 0 ? 99 : localOrder.indexOf(a.slug)) - (localOrder.indexOf(b.slug) < 0 ? 99 : localOrder.indexOf(b.slug))) : orderedServices;
 const canonical = `/pulido-de-suelos-en-${city.slug}`;
 // Enlazado interno: municipios hijos si es capital; enlace a la capital si es municipio.
 const childTowns = townsContent.filter((t) => t.parentSlug === city.slug);
@@ -56,6 +58,7 @@ const breadcrumbSchema = {
       </div>
       <div class="mt-8 flex flex-wrap gap-3">
         <Button href="/contacto" variant="secondary">Pide presupuesto</Button>
+        {city.slug === "cordoba" && <a href={telHref} class="self-center font-semibold underline">Llámanos</a>}
         <Button href={whatsappHref} variant="ghost" class="text-white hover:bg-brand-800">
           💬 WhatsApp
         </Button>
@@ -92,7 +95,7 @@ const breadcrumbSchema = {
     </h2>
     <div class="mt-8 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
       {
-        orderedServices.map((s) => (
+        cityServices.map((s) => (
           <ServiceCard slug={s.slug} name={s.name} short={s.short} />
         ))
       }
@@ -134,6 +137,25 @@ const breadcrumbSchema = {
         <li><a href="/blog/restauracion-terrazo-ceip-beato-juan-avila-montilla/">Restauración de terrazo en el CEIP Beato Juan de Ávila de Montilla</a></li>
         <li><a href="/blog/pulido-abrillantado-marmol-vivienda-cordoba/">Pulido y abrillantado de mármol en una vivienda de Córdoba capital</a></li>
       </ul>
+    </section>
+  )}
+
+  {city.slug === "cordoba" && (
+    <section class="mx-auto max-w-7xl px-6 pb-16">
+      <h2 class="text-2xl font-bold text-slate-900">Resultados reales de pulido de suelos en Córdoba</h2>
+      <div class="mt-6 grid gap-6 sm:grid-cols-2">
+        <a href="/blog/pulido-abrillantado-marmol-vivienda-cordoba/" class="overflow-hidden rounded-xl border border-slate-200">
+          <img src="/images/blog/WhatsApp%20Image%202026-11-30%20at%2018.57.00%20%281%29.jpeg" alt="Mármol abrillantado con efecto espejo en vivienda de Córdoba capital" loading="lazy" class="aspect-[4/3] w-full object-cover" />
+          <p class="p-4 font-semibold text-brand-700">Restauración de mármol en vivienda de Córdoba</p>
+        </a>
+        <a href="/blog/pulido-abrillantado-marmol-vivienda-cordoba/" class="overflow-hidden rounded-xl border border-slate-200">
+          <img src="/images/blog/WhatsApp%20Image%202026-11-30%20at%2018.57.00%20%283%29.jpeg" alt="Escalera de mármol restaurada en Córdoba" loading="lazy" class="aspect-[4/3] w-full object-cover" />
+          <p class="p-4 font-semibold text-brand-700">Pulido de escaleras de mármol</p>
+        </a>
+      </div>
+      <h2 class="mt-10 text-2xl font-bold text-slate-900">¿Cuánto cuesta pulir y abrillantar un suelo en Córdoba?</h2>
+      <p class="mt-4 text-slate-700">El presupuesto por metro cuadrado depende del material, la superficie, las rayaduras, las reparaciones necesarias y el acabado. Las escaleras y los espacios de acceso difícil requieren una valoración específica. Envíanos fotografías y los metros cuadrados para obtener un presupuesto ajustado.</p>
+      <div class="mt-5 flex flex-wrap gap-4"><Button href={whatsappHref} variant="secondary">Enviar fotos por WhatsApp</Button><a href={telHref} class="self-center font-semibold text-brand-700 underline">Llamar para pedir presupuesto</a></div>
     </section>
   )}
 
