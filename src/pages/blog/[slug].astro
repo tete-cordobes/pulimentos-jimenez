@@ -20,6 +20,15 @@ const { post } = Astro.props;
 const { Content } = await render(post);
 
 const canonical = `/blog/${post.id}`;
+const cordobaLinks = [
+  ["pulido-abrillantado-marmol-vivienda-cordoba", "pulido-de-marmol", "Pulido de mármol en Córdoba"],
+  ["pulido-marmol-crema-marfil-ministerios-cordoba", "pulido-de-marmol", "Pulido de mármol en Córdoba"],
+  ["restauracion-terrazo-ceip-beato-juan-avila-montilla", "pulido-de-terrazo", "Pulido de terrazo en Córdoba"],
+  ["pulido-hormigon-restaurante-las-camachas-montilla", "pulido-de-hormigon", "Pulido de hormigón en Córdoba"],
+  ["cuanto-cuesta-pulir-marmol-cordoba", "pulido-de-marmol", "Pulido de mármol en Córdoba"],
+  ["cuanto-cuesta-pulir-terrazo-cordoba", "pulido-de-terrazo", "Pulido de terrazo en Córdoba"],
+];
+const localLink = cordobaLinks.find(([id]) => id === post.id);
 
 const fecha = post.data.pubDate.toLocaleDateString("es-ES", {
   day: "numeric",
@@ -137,6 +146,15 @@ const breadcrumbSchema = {
     </div>
   </article>
 
+  {localLink && (
+    <section class="mx-auto max-w-3xl px-6 pb-12">
+      <h2 class="text-xl font-bold">Servicios relacionados en Córdoba</h2>
+      <div class="mt-4 flex flex-wrap gap-4">
+        <a class="font-semibold text-brand-700 underline" href={`/${localLink[1]}-en-cordoba/`}>{localLink[2]}</a>
+        <a class="font-semibold text-brand-700 underline" href="/pulido-de-suelos-en-cordoba/">Pulido y abrillantado de suelos en Córdoba</a>
+      </div>
+    </section>
+  )}
   <CTASection />
 
   <script type="application/ld+json" set:html={JSON.stringify(postSchema)} />
