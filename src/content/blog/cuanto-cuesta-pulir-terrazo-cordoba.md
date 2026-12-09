@@ -26,3 +26,5 @@ No ofrecemos una tarifa única sin valorar estos factores. Un presupuesto debe i
 Envíanos fotografías, localidad, metros cuadrados aproximados y el acabado que deseas. Consulta nuestro servicio de [pulido de terrazo en Córdoba](/pulido-de-terrazo-en-cordoba/) o todos los [servicios de pulido y abrillantado de suelos en Córdoba](/pulido-de-suelos-en-cordoba/).
 
 [Solicita presupuesto sin compromiso](/contacto/).
+
+Consulta también nuestra [guía general de precios de pulido de suelos en Córdoba](/blog/precio-pulir-suelo-cordoba/).
