@@ -1,5 +1,5 @@
 ---
-title: "Pulido, cristalizado y vitrificado: qué diferencia hay"
+title: "Pulido y cristalizado de suelos: diferencias con el vitrificado"
 description: "Pulido quita raya, cristalizado da brillo a mármol y terrazo, vitrificado sella. Qué tratamiento le va a tu suelo y cuál no mezclar."
 pubDate: 2026-08-16
 draft: false

@@ -1,5 +1,5 @@
 ---
-title: "¿Cuánto cuesta pulir un suelo en Córdoba? Precios y recomendaciones"
+title: "Pulido de suelos en Córdoba: precios por m²"
 description: "Consulta precios orientativos por m² de pulido y abrillantado de mármol, terrazo y hormigón en Córdoba. Solicita presupuesto sin compromiso."
 pubDate: 2026-12-09
 draft: false
