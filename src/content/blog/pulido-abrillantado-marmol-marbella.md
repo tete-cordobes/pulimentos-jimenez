@@ -56,12 +56,10 @@ Depende del tránsito, la limpieza, el mantenimiento y el tipo de acabado; no ex
 **¿Atendéis viviendas y comunidades en Marbella?**
 Sí, valoramos solicitudes de particulares y comunidades en Marbella y otras localidades de la Costa del Sol.
 
-## Fotografías de acabados reales en la Costa del Sol
+## Ejemplos reales de acabados de mármol
 
-Estas fotografías muestran acabados de mármol de trabajos realizados por nuestro equipo en la Costa del Sol. Se incluyen como ejemplos de brillo y recuperación visual, sin atribuir una localidad concreta a cada imagen.
+Estas fotografías son de trabajos realizados por nuestro equipo en viviendas y establecimientos hoteleros. Muestran ejemplos de acabado, sin atribuirles una ubicación concreta.
 
-![Pavimento de mármol pulido con reflejos en vivienda de la Costa del Sol](/images/blog/marbella-marmol-abrillantado-vivienda.webp)
+![Suelo de mármol pulido con acabado espejo en salón de vivienda](/proyectos/marmol-salon2.webp)
 
-![Detalle del brillo y reflejo en mármol tratado en la Costa del Sol](/images/blog/marbella-marmol-brillo-reflejo.webp)
-
-<!-- NOTA EDITORIAL: Fotografías pendientes de carga: seleccionar dos imágenes de mármol de trabajos reales en la Costa del Sol; no afirmar que la foto se tomó en Marbella. No publicar imágenes hasta que sus archivos existan en public/ y las rutas estén verificadas. -->
+![Mármol blanco con cenefa negra cristalizado y vitrificado en un hotel](/proyectos/vitrificado-marmol-hotel.webp)

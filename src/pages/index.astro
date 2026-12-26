@@ -8,6 +8,7 @@ import LogoCarousel from "../components/LogoCarousel.astro";
 
 // Home estática provisional (design system). En la Fase 4/5 puede pasar a Storyblok.
 export const prerender = true;
+const photoQuoteHref = `https://wa.me/${site.whatsapp}?text=${encodeURIComponent("Hola, me gustaría pedir presupuesto para mi suelo.\nLocalidad: \nTipo de suelo: \nMetros cuadrados aproximados: \nAdjunto fotografías del pavimento.")}`;
 ---
 
 <Layout
@@ -62,13 +63,33 @@ export const prerender = true;
     </div>
   </section>
 
-  <section class="mx-auto max-w-4xl px-6 py-8 text-center">
-    <p class="text-slate-700">
-      ¿Buscas profesionales cerca de ti? Consulta nuestros
-      <a href="/pulido-de-suelos-en-cordoba/" class="font-semibold text-brand-700 underline underline-offset-2">servicios de pulido y abrillantado de suelos en Córdoba capital y provincia</a>,
-      con ejemplos de trabajos realizados en la zona.
-      También puedes consultar nuestros servicios de <a href="/pulido-de-marmol-en-cordoba/" class="font-semibold text-brand-700 underline">pulido de mármol</a>, <a href="/pulido-de-terrazo-en-cordoba/" class="font-semibold text-brand-700 underline">pulido de terrazo</a> y <a href="/pulido-de-hormigon-en-cordoba/" class="font-semibold text-brand-700 underline">pulido de hormigón en Córdoba</a>.
-    </p>
+  <section class="mx-auto max-w-7xl px-6 py-12">
+    <h2 class="text-center text-2xl font-bold tracking-tight text-slate-900 sm:text-3xl">Pulido de suelos cerca de ti</h2>
+    <div class="mt-6 grid gap-5 md:grid-cols-2">
+      <div class="rounded-2xl border border-slate-200 bg-white p-6">
+        <h3 class="text-xl font-semibold text-slate-900"><a href="/pulido-de-suelos-en-cordoba/" class="text-brand-700 underline underline-offset-2">Pulido de suelos en Córdoba</a></h3>
+        <p class="mt-3 text-slate-600">Córdoba capital y provincia: pavimentos de viviendas, comunidades, comercios y naves industriales.</p>
+        <ul class="mt-4 flex flex-wrap gap-x-4 gap-y-2 text-sm font-semibold text-brand-700">
+          <li><a href="/pulido-de-suelos-en-la-carlota/" class="underline underline-offset-2">La Carlota</a></li>
+          <li><a href="/pulido-de-marmol-en-cordoba/" class="underline underline-offset-2">Pulido de mármol</a></li>
+          <li><a href="/pulido-de-terrazo-en-cordoba/" class="underline underline-offset-2">Pulido de terrazo</a></li>
+          <li><a href="/pulido-de-hormigon-en-cordoba/" class="underline underline-offset-2">Pulido de hormigón</a></li>
+        </ul>
+      </div>
+      <div class="rounded-2xl border border-slate-200 bg-white p-6">
+        <h3 class="text-xl font-semibold text-slate-900"><a href="/pulido-de-suelos-en-malaga/" class="text-brand-700 underline underline-offset-2">Pulido de suelos en Málaga</a></h3>
+        <p class="mt-3 text-slate-600">Málaga capital y Costa del Sol: recuperamos el brillo de mármol y terrazo en pisos, chalets, hoteles y comunidades.</p>
+        <ul class="mt-4 flex flex-wrap gap-x-4 gap-y-2 text-sm font-semibold text-brand-700">
+          <li><a href="/pulido-de-marmol-en-malaga/" class="underline underline-offset-2">Pulido de mármol</a></li>
+          <li><a href="/pulido-de-terrazo-en-malaga/" class="underline underline-offset-2">Pulido de terrazo</a></li>
+          <li><a href="/abrillantado-de-suelos-en-malaga/" class="underline underline-offset-2">Abrillantado</a></li>
+          <li><a href="/pulido-de-suelos-en-marbella/" class="underline underline-offset-2">Marbella</a></li>
+          <li><a href="/pulido-de-suelos-en-mijas/" class="underline underline-offset-2">Mijas</a></li>
+          <li><a href="/pulido-de-suelos-en-fuengirola/" class="underline underline-offset-2">Fuengirola</a></li>
+        </ul>
+      </div>
+    </div>
+    <p class="mt-5 text-center"><a href="/zonas-de-trabajo/" class="font-semibold text-brand-700 underline underline-offset-2">Consultar todas las zonas de trabajo</a></p>
   </section>
 
   <!-- CLIENTES: carrusel de logos, justo bajo el hero (confianza inmediata) -->
@@ -205,7 +226,8 @@ export const prerender = true;
         industriales, ofrecemos prueba gratuita in situ.
       </p>
       <div class="flex flex-wrap justify-center gap-3">
-        <Button href="/contacto" variant="secondary">Pedir presupuesto</Button>
+        <Button href="/contacto/" variant="secondary">Pedir presupuesto</Button>
+        <Button href={photoQuoteHref} variant="ghost" class="border border-white/30 text-white hover:bg-brand-800">Enviar fotos por WhatsApp</Button>
         <Button href="/calculadora-precio" variant="ghost" class="text-white hover:bg-brand-800">
           Calcular precio por m²
         </Button>

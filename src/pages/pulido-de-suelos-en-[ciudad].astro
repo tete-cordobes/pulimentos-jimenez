@@ -25,8 +25,10 @@ interface Props {
 
 const { city } = Astro.props;
 const localOrder = ["pulir-marmol", "pulido-de-terrazo", "abrillantado-de-suelos", "pulido-de-hormigon", "pulido-de-escaleras", "pavimentos-epoxi", "barro-cocido-terracota"];
-const cityServices = city.slug === "cordoba" ? [...orderedServices].sort((a,b) => (localOrder.indexOf(a.slug) < 0 ? 99 : localOrder.indexOf(a.slug)) - (localOrder.indexOf(b.slug) < 0 ? 99 : localOrder.indexOf(b.slug))) : orderedServices;
-const canonical = `/pulido-de-suelos-en-${city.slug}`;
+const residentialFocus = ["cordoba", "la-carlota", "malaga"].includes(city.slug) || city.parentSlug === "malaga";
+const cityServices = residentialFocus ? [...orderedServices].sort((a,b) => (localOrder.indexOf(a.slug) < 0 ? 99 : localOrder.indexOf(a.slug)) - (localOrder.indexOf(b.slug) < 0 ? 99 : localOrder.indexOf(b.slug))) : orderedServices;
+const canonical = `/pulido-de-suelos-en-${city.slug}/`;
+const localQuoteHref = `https://wa.me/${site.whatsapp}?text=${encodeURIComponent(`Hola, me gustaría pedir presupuesto para mi suelo en ${city.name}.\nTipo de suelo: \nMetros cuadrados aproximados: \nAdjunto fotografías del pavimento.`)}`;
 // Enlazado interno: municipios hijos si es capital; enlace a la capital si es municipio.
 const childTowns = townsContent.filter((t) => t.parentSlug === city.slug);
 const isTown = Boolean(city.parentSlug);
@@ -58,9 +60,9 @@ const breadcrumbSchema = {
       </div>
       <div class="mt-8 flex flex-wrap gap-3">
         <Button href="/contacto" variant="secondary">Pide presupuesto</Button>
-        {city.slug === "cordoba" && <a href={telHref} class="self-center font-semibold underline">Llámanos</a>}
-        <Button href={whatsappHref} variant="ghost" class="text-white hover:bg-brand-800">
-          💬 WhatsApp
+        <a href={telHref} class="self-center font-semibold underline">Llámanos</a>
+        <Button href={localQuoteHref} variant="ghost" class="border border-white/30 text-white hover:bg-brand-800">
+          Enviar fotos por WhatsApp
         </Button>
       </div>
     </div>
@@ -85,6 +87,24 @@ const breadcrumbSchema = {
       <p class="mt-3 text-sm text-slate-600">Ejemplos de trabajos reales de nuestro equipo; localidad de las fotografías no especificada.</p>
       <p class="mt-5">Para conocer el precio, envíanos fotos, localidad y metros cuadrados. <a href="/blog/cuanto-cuesta-pulir-suelo-marmol-malaga/" class="underline">Consulta qué influye en el precio del pulido de mármol.</a></p>
       <div class="mt-5"><Button href={whatsappHref} variant="secondary">Enviar fotos por WhatsApp</Button></div>
+    </section>
+  )}
+
+  {city.slug === "la-carlota" && (
+    <section class="mx-auto max-w-7xl px-6 py-12">
+      <h2 class="text-2xl font-bold text-slate-900">Trabajos reales en Córdoba y la campiña</h2>
+      <p class="mt-3 max-w-3xl text-slate-600">Estos proyectos de localidades próximas muestran los tratamientos que también ofrecemos a clientes de La Carlota.</p>
+      <div class="mt-6 grid gap-5 sm:grid-cols-2">
+        <a href="/blog/recuperacion-hormigon-retirada-resina-epoxi-deteriorada/" class="overflow-hidden rounded-xl border border-slate-200">
+          <img src="/images/blog/fuente-palmera-07.webp" alt="Acabado del hormigón tras la recuperación de una nave en Fuente Palmera" loading="lazy" decoding="async" class="aspect-[4/3] w-full object-cover" />
+          <p class="p-4 font-semibold text-brand-700">Recuperación de hormigón y retirada de epoxi en Fuente Palmera</p>
+        </a>
+        <a href="/blog/pulido-abrillantado-marmol-vivienda-cordoba/" class="overflow-hidden rounded-xl border border-slate-200">
+          <img src="/images/blog/WhatsApp%20Image%202026-11-30%20at%2018.57.00%20%281%29.jpeg" alt="Mármol pulido y abrillantado en una vivienda de Córdoba capital" loading="lazy" decoding="async" class="aspect-[4/3] w-full object-cover" />
+          <p class="p-4 font-semibold text-brand-700">Pulido y abrillantado de mármol en vivienda de Córdoba</p>
+        </a>
+      </div>
+      <p class="mt-6 text-slate-700">Si necesitas información sobre el tratamiento de tu pavimento, consulta nuestros servicios de <a href="/pulido-de-marmol-en-cordoba/" class="font-semibold text-brand-700 underline">mármol</a>, <a href="/pulido-de-terrazo-en-cordoba/" class="font-semibold text-brand-700 underline">terrazo</a> y <a href="/pulido-de-hormigon-en-cordoba/" class="font-semibold text-brand-700 underline">hormigón</a> en Córdoba.</p>
     </section>
   )}
 
@@ -249,11 +269,18 @@ const breadcrumbSchema = {
       </h2>
       <div class="mt-6 flex flex-wrap gap-3">
         {
-          city.nearby.map((n) => (
-            <span class="rounded-full bg-white px-4 py-2 text-sm font-medium text-slate-700 ring-1 ring-slate-200">
-              {n}
-            </span>
-          ))
+          city.nearby.map((n) => {
+            const slug = slugByName.get(n);
+            return slug && slug !== city.slug ? (
+              <a href={`/pulido-de-suelos-en-${slug}/`} class="rounded-full bg-white px-4 py-2 text-sm font-semibold text-brand-700 ring-1 ring-slate-200 transition hover:bg-brand-50">
+                {n}
+              </a>
+            ) : (
+              <span class="rounded-full bg-white px-4 py-2 text-sm font-medium text-slate-700 ring-1 ring-slate-200">
+                {n}
+              </span>
+            );
+          })
         }
       </div>
     </div>

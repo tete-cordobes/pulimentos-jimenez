@@ -48,12 +48,10 @@ No. El pulido puede corregir desgaste y rayas superficiales mediante abrasión c
 **¿Trabajáis en comunidades de propietarios de Málaga?**
 Sí, valoramos proyectos en portales, escaleras y zonas comunes de comunidades, según la superficie y las necesidades del edificio.
 
-## Fotografías de trabajos reales en la Costa del Sol
+## Fotografías de trabajos reales de pulido de mármol
 
-Estas imágenes muestran un trabajo de pulido de pavimento de piedra en la Costa del Sol: una fase de intervención y el acabado brillante. Son ejemplos de trabajos realizados por nuestro equipo, no una tarifa ni una garantía de resultado idéntico para todos los suelos.
+Estos acabados corresponden a trabajos reales de Pulimentos Jiménez en viviendas y sirven como referencia visual del resultado del pulido y cristalizado. No atribuimos estas imágenes a una localidad concreta.
 
-![Proceso de pulido de pavimento de mármol en la Costa del Sol](/images/blog/malaga-marmol-pulido-proceso.webp)
+![Mármol pulido y cristalizado en salón de vivienda](/proyectos/marmol-salon.webp)
 
-![Acabado brillante de pavimento de mármol en la Costa del Sol](/images/blog/malaga-marmol-pulido-resultado.webp)
-
-<!-- NOTA EDITORIAL: Fotografías pendientes de carga: seleccionar dos imágenes de mármol de trabajos reales en la Costa del Sol; no asignar localidad concreta a la imagen. No publicar imágenes hasta que sus archivos existan en public/ y las rutas estén verificadas. -->
+![Mármol blanco abrillantado en dormitorio](/proyectos/marmol-dormitorio.webp)

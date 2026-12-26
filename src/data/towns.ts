@@ -9,6 +9,37 @@ import type { CityContent } from "./cities";
 export const townsContent: CityContent[] = [
   // ---- CÓRDOBA ----
   {
+    slug: "la-carlota",
+    name: "La Carlota",
+    province: "Córdoba",
+    parentSlug: "cordoba",
+    parentName: "Córdoba",
+    h1: "Pulidor de suelos en La Carlota",
+    metaTitle: "Pulido y abrillantado de suelos en La Carlota | Pulimentos Jiménez",
+    metaDescription:
+      "Pulido de mármol, terrazo, hormigón y escaleras en La Carlota (Córdoba). Restauración, abrillantado y resina epoxi. Presupuesto sin compromiso.",
+    intro: [
+      "En Pulimentos y Aplicaciones Jiménez realizamos pulido y abrillantado de suelos en La Carlota y su entorno. Atendemos particulares, comunidades, comercios y empresas desde nuestra base en la propia localidad. Valoramos tanto pavimentos antiguos que han perdido el brillo como suelos de obra nueva que necesitan un acabado profesional.",
+      "En viviendas recuperamos mármol y terrazo rayados o desgastados con herramienta diamantada y, cuando el material lo permite, abrillantado o cristalizado. También tratamos escaleras y barro cocido. En garajes, talleres y naves valoramos el pulido y densificado del hormigón, la retirada de revestimientos deteriorados y la aplicación de resina epoxi.",
+      "Contamos con maquinaria propia para adaptar cada intervención a la superficie y a los accesos del inmueble. Para preparar un presupuesto, indícanos el material, la superficie aproximada y el estado del suelo. Puedes enviarnos fotografías por WhatsApp.",
+    ],
+    nearby: ["Fuente Palmera", "Córdoba", "Montilla", "Écija"],
+    faqs: [
+      {
+        q: "¿Se puede abrillantar el terrazo o el mármol de una vivienda sin cambiarlo?",
+        a: "En muchos casos sí. Primero comprobamos si basta un abrillantado o si el pavimento necesita un pulido previo para corregir desgaste, rayaduras o desniveles. Si hay piezas sueltas o daños profundos, los valoramos por separado.",
+      },
+      {
+        q: "¿Tratáis suelos de hormigón en naves y garajes de La Carlota?",
+        a: "Sí. Estudiamos el estado de la solera, posibles revestimientos antiguos y el uso que tendrá. A partir de esa valoración proponemos pulido, densificación, sellado o un revestimiento de resina adecuado.",
+      },
+      {
+        q: "¿Cómo pido presupuesto de pulido de suelos en La Carlota?",
+        a: "Envíanos fotos generales y de las zonas más desgastadas, los metros cuadrados aproximados y la localidad. Te orientamos sobre el tratamiento necesario y, cuando proceda, valoramos el suelo in situ. El presupuesto es sin compromiso.",
+      },
+    ],
+  },
+  {
     slug: "lucena",
     name: "Lucena",
     province: "Córdoba",
