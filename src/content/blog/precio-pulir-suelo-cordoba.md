@@ -1,11 +1,11 @@
 ---
 title: "Pulido de suelos en Córdoba: precios por m²"
-description: "Consulta precios orientativos por m² de pulido y abrillantado de mármol, terrazo y hormigón en Córdoba. Solicita presupuesto sin compromiso."
+description: "¿Cuánto cuesta pulir un suelo en Córdoba? Consulta precios orientativos por m² de mármol, terrazo y hormigón. Pide tu presupuesto sin compromiso."
 pubDate: 2026-12-09
 draft: false
 ---
 
-¿Tu suelo ha perdido el brillo o presenta arañazos? En Pulimentos y aplicaciones Jiménez restauramos pavimentos en Córdoba y provincia sin necesidad de sustituirlos cuando su estado lo permite.
+¿Tu suelo ha perdido el brillo o presenta arañazos? Con nuestro [servicio de pulido de suelos en Córdoba](/pulido-de-suelos-en-cordoba/) restauramos pavimentos sin necesidad de sustituirlos cuando su estado lo permite.
 
 ![Acabado de hormigón pulido](/images/blog/IMG_4163.jpeg)
 
@@ -20,6 +20,8 @@ draft: false
 | Restauración de pavimentos deteriorados | Según valoración |
 
 Los precios son orientativos, no presupuestos cerrados. La superficie, accesibilidad, reparaciones, acabado e impuestos aplicables deben concretarse en cada presupuesto.
+
+Si tu suelo solo ha perdido brillo, consulta nuestro [abrillantado de suelos en Córdoba](/abrillantado-de-suelos-en-cordoba/) antes de decidir el tratamiento.
 
 ## Pulido y abrillantado de mármol
 
@@ -53,6 +55,6 @@ Si el pavimento conserva una base estable, restaurarlo puede evitar el coste y l
 
 ## Solicita presupuesto en Córdoba y provincia
 
-Trabajamos en Córdoba capital, La Carlota, Montilla, Lucena, Puente Genil, Palma del Río, Fuente Palmera y Baena. Consulta todos nuestros [servicios de pulido de suelos en Córdoba](/pulido-de-suelos-en-cordoba/) o [solicita presupuesto sin compromiso](/contacto/).
+Trabajamos en Córdoba capital, La Carlota, Montilla, Lucena, Puente Genil, Palma del Río, Fuente Palmera y Baena. Consulta también nuestro [servicio de pulido y abrillantado en La Carlota](/pulido-de-suelos-en-la-carlota/) o [solicita presupuesto sin compromiso](/contacto/).
 
 **Pulimentos y aplicaciones Jiménez. Calidad y garantía bajo sus pies.**

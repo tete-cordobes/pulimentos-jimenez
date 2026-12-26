@@ -1,6 +1,6 @@
 ---
 title: "Pulido y cristalizado de suelos: diferencias con el vitrificado"
-description: "Pulido quita raya, cristalizado da brillo a mármol y terrazo, vitrificado sella. Qué tratamiento le va a tu suelo y cuál no mezclar."
+description: "Pulido y cristalizado de suelos de mármol y terrazo: descubre sus diferencias con el vitrificado, cuándo elegir cada tratamiento y cómo pedir presupuesto."
 pubDate: 2026-08-16
 draft: false
 ---
@@ -38,6 +38,8 @@ La tabla es orientativa. El diagnóstico real se hace viendo el pavimento: un m�
 | Terrazo cansado | Pulir + cristalizar o abrillantar | Pintar o encerrar suciedad |
 | Mucho tránsito ya pulido | Vitrificar para proteger | Volver a pulir cada mes |
 | Parquet / madera | No es nuestro trabajo | Pedirnos un vitrificado de madera |
+
+Si quieres recuperar un pavimento desgastado en una vivienda o comunidad de la Costa del Sol, consulta nuestro [pulido de mármol en Málaga](/pulido-de-marmol-en-malaga/) o [pulido de terrazo en Málaga](/pulido-de-terrazo-en-malaga/). Si el suelo solo ha perdido brillo, podemos valorar el [abrillantado de suelos en Córdoba](/abrillantado-de-suelos-en-cordoba/) o el [abrillantado de suelos en Málaga](/abrillantado-de-suelos-en-malaga/).
 
 ## Preguntas frecuentes
 

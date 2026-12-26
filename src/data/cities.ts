@@ -33,7 +33,7 @@ export const citiesContent: CityContent[] = [
     h1: "Pulido y abrillantado de suelos en Córdoba",
     metaTitle: "Pulido y abrillantado de suelos en Córdoba | Pulimentos Jiménez",
     metaDescription:
-      "Pulidor de suelos en Córdoba: pulido y abrillantado de mármol, terrazo y hormigón, escaleras, resina epoxi y barro cocido. Pide presupuesto.",
+      "Pulido y abrillantado de suelos en Córdoba y provincia: mármol, terrazo, hormigón y escaleras. También resina epoxi y barro cocido. Pide presupuesto.",
     intro: [
       "¿Buscas un pulidor de suelos en Córdoba? En Pulimentos y Aplicaciones Jiménez somos especialistas en el pulido, abrillantado, restauración y tratamiento de pavimentos. Recuperamos suelos de mármol, terrazo y hormigón, pulimos escaleras, aplicamos resina epoxi y tratamos barro cocido. Trabajamos en Córdoba capital y toda la provincia desde nuestra base en La Carlota.",
       "Para particulares y comunidades de propietarios, recuperamos suelos desgastados, rayados o sin brillo mediante pulido diamantado y, cuando procede, abrillantado cristalizado. Para constructoras, comercios y naves industriales, ofrecemos tratamientos adaptados al material, al tránsito y al acabado requerido, incluyendo densificación y sellado de hormigón y aplicación o retirada de resina epoxi.",
@@ -69,7 +69,7 @@ export const citiesContent: CityContent[] = [
     h1: "Pulidor de suelos en Málaga",
     metaTitle: "Pulidor de suelos en Málaga | Pulimentos Jiménez",
     metaDescription:
-      "Pulido de suelos en Málaga para constructoras, naves industriales, viviendas y comunidades. Hormigón, mármol, terrazo y abrillantado. Pide presupuesto.",
+      "Pulidor de suelos en Málaga y Costa del Sol. Pulido y abrillantado de mármol y terrazo en viviendas y comunidades; también hormigón. Pide presupuesto.",
     intro: [
       "En Pulimentos y Aplicaciones Jiménez ofrecemos pulido y tratamiento de suelos en Málaga para constructoras, naves industriales, locales comerciales, viviendas y comunidades de propietarios. Trabajamos con hormigón, mármol y terrazo y nos desplazamos a Málaga capital, Marbella y otras localidades de la Costa del Sol.",
       "Realizamos pulido diamantado y densificación de hormigón para soleras industriales, restauración y cristalizado de mármol, pulido de terrazo y aplicaciones de resina epoxi. Valoramos cada pavimento según su estado, superficie y uso para proponer un tratamiento adecuado. Solicita presupuesto sin compromiso.",
