@@ -26,7 +26,8 @@ interface Props {
 const { city } = Astro.props;
 const localOrder = ["pulir-marmol", "pulido-de-terrazo", "abrillantado-de-suelos", "pulido-de-hormigon", "pulido-de-escaleras", "pavimentos-epoxi", "barro-cocido-terracota"];
 const residentialFocus = ["cordoba", "la-carlota", "malaga"].includes(city.slug) || city.parentSlug === "malaga";
-const cityServices = residentialFocus ? [...orderedServices].sort((a,b) => (localOrder.indexOf(a.slug) < 0 ? 99 : localOrder.indexOf(a.slug)) - (localOrder.indexOf(b.slug) < 0 ? 99 : localOrder.indexOf(b.slug))) : orderedServices;
+const detailedLucenaServices = ["pulir-marmol", "pulido-de-terrazo", "abrillantado-de-suelos", "pulido-de-escaleras", "pulido-de-hormigon", "pavimentos-epoxi"];
+const cityServices = city.slug === "lucena" ? orderedServices.filter((service) => !detailedLucenaServices.includes(service.slug)) : residentialFocus ? [...orderedServices].sort((a,b) => (localOrder.indexOf(a.slug) < 0 ? 99 : localOrder.indexOf(a.slug)) - (localOrder.indexOf(b.slug) < 0 ? 99 : localOrder.indexOf(b.slug))) : orderedServices;
 const canonical = `/pulido-de-suelos-en-${city.slug}/`;
 const localQuoteHref = `https://wa.me/${site.whatsapp}?text=${encodeURIComponent(`Hola, me gustaría pedir presupuesto para mi suelo en ${city.name}.\nTipo de suelo: \nMetros cuadrados aproximados: \nAdjunto fotografías del pavimento.`)}`;
 // Enlazado interno: municipios hijos si es capital; enlace a la capital si es municipio.
@@ -108,10 +109,76 @@ const breadcrumbSchema = {
     </section>
   )}
 
+  {city.slug === "lucena" && (
+    <section class="mx-auto max-w-7xl px-6 py-12">
+      <h2 class="text-3xl font-bold tracking-tight text-slate-900">Pulido de mármol y terrazo en Lucena para particulares</h2>
+      <p class="mt-4 max-w-3xl text-slate-700">Recupera el suelo de tu piso, casa, escalera o comunidad de propietarios sin sustituir el pavimento cuando su estado permite restaurarlo. Valoramos si necesita pulido, reparación o únicamente recuperar el brillo.</p>
+      <div class="mt-6 grid gap-5 sm:grid-cols-2">
+        {[
+          { title: "Pulido de mármol en Lucena", text: "Pulido diamantado para corregir desgaste y marcas superficiales, reparación de pequeñas coqueras cuando procede y cristalizado para recuperar la luminosidad de la piedra.", href: "/servicios/pulir-marmol/" },
+          { title: "Pulido de terrazo en Lucena", text: "Restauración de terrazo antiguo o desgastado en viviendas, comercios y zonas comunes, mediante desbastado, afinado y abrillantado según el estado del suelo.", href: "/servicios/pulido-de-terrazo/" },
+          { title: "Abrillantado de suelos en Lucena", text: "Si el mármol o terrazo ha perdido brillo pero conserva una superficie regular, valoramos un abrillantado o cristalizado sin necesidad de pulirlo de nuevo.", href: "/servicios/abrillantado-de-suelos/" },
+          { title: "Pulido de escaleras en Lucena", text: "Recuperación y abrillantado de peldaños y rellanos de mármol o terrazo, con maquinaria adaptada a cada espacio y al estado de la superficie.", href: "/servicios/pulido-de-escaleras/" },
+        ].map((item) => (
+          <div class="rounded-xl border border-slate-200 p-6">
+            <h3 class="text-xl font-semibold text-slate-900">{item.title}</h3>
+            <p class="mt-3 text-slate-600">{item.text}</p>
+            <a href={item.href} class="mt-4 inline-block font-semibold text-brand-700 underline">Conocer el tratamiento</a>
+          </div>
+        ))}
+      </div>
+      <div class="mt-6"><Button href={localQuoteHref} variant="secondary">Enviar fotos de mi suelo en Lucena</Button></div>
+    </section>
+  )}
+
+  {city.slug === "lucena" && (
+    <section class="border-y border-slate-200 bg-slate-50">
+      <div class="mx-auto max-w-7xl px-6 py-12">
+        <h2 class="text-3xl font-bold tracking-tight text-slate-900">Pavimentos industriales en Lucena</h2>
+        <p class="mt-4 max-w-3xl text-slate-700">Tratamientos para naves del mueble, empresas del frío industrial, talleres, almacenes y locales comerciales. Estudiamos el estado de la solera y el uso de cada zona para elegir el acabado.</p>
+        <div class="mt-6 grid gap-5 sm:grid-cols-2">
+          {[
+            { title: "Pulido de hormigón en Lucena", text: "Pulido diamantado y densificado con litio cuando corresponde, para mejorar la dureza superficial y facilitar la limpieza de la solera.", href: "/servicios/pulido-de-hormigon/" },
+            { title: "Pulido de naves industriales en Lucena", text: "Recuperación de pavimentos de talleres y almacenes con desgaste o restos de revestimientos. Planificación por fases cuando el proyecto lo permite.", href: "/pulido-de-naves-industriales-en-cordoba/" },
+            { title: "Resina epoxi en Lucena", text: "Preparación del soporte y aplicación de resina epoxi en zonas productivas, almacenes, garajes y locales, adaptada a las condiciones de cada pavimento.", href: "/servicios/pavimentos-epoxi/" },
+            { title: "Retirada de resina epoxi y recuperación del soporte", text: "Valoración de revestimientos deteriorados y preparación mecánica de la superficie para pulir el hormigón o aplicar un nuevo tratamiento.", href: "/eliminacion-de-resina-epoxi-en-cordoba/" },
+          ].map((item) => (
+            <div class="rounded-xl border border-slate-200 bg-white p-6">
+              <h3 class="text-xl font-semibold text-slate-900">{item.title}</h3>
+              <p class="mt-3 text-slate-600">{item.text}</p>
+              <a href={item.href} class="mt-4 inline-block font-semibold text-brand-700 underline">Más información</a>
+            </div>
+          ))}
+        </div>
+        <p class="mt-6 text-slate-700">¿Quieres conocer el coste de recuperar tu solera? Consulta nuestra <a href="/precio-pulido-hormigon/" class="font-semibold text-brand-700 underline">guía de precios del pulido de hormigón</a> y pide una valoración para tu nave.</p>
+        <div class="mt-5"><Button href={localQuoteHref}>Solicitar presupuesto industrial</Button></div>
+      </div>
+    </section>
+  )}
+
+  {city.slug === "lucena" && (
+    <section class="mx-auto max-w-7xl px-6 py-12">
+      <h2 class="text-2xl font-bold text-slate-900">Ejemplos reales de restauración de pavimentos</h2>
+      <p class="mt-3 max-w-3xl text-slate-600">Estos trabajos realizados en otras localidades de Andalucía muestran los tratamientos que también ofrecemos en Lucena.</p>
+      <div class="mt-6 grid gap-5 sm:grid-cols-3">
+        {[
+          { src: "/images/blog/WhatsApp%20Image%202026-11-30%20at%2018.57.00%20%281%29.jpeg", alt: "Acabado de mármol pulido y cristalizado en una vivienda de Córdoba capital", title: "Mármol en vivienda de Córdoba", href: "/blog/pulido-abrillantado-marmol-vivienda-cordoba/" },
+          { src: "/images/blog/terrazo-coviran-jaen-acabado.webp", alt: "Terrazo gris restaurado y cristalizado en el local comercial de Jaén", title: "Terrazo de 30 años en supermercado Covirán, Jaén", href: "/blog/pulido-abrillantado-terrazo-coviran-jaen/" },
+          { src: "/images/blog/fuente-palmera-07.webp", alt: "Superficie de hormigón recuperada tras retirar la resina epoxi en Fuente Palmera", title: "Recuperación de hormigón en nave de Fuente Palmera", href: "/blog/recuperacion-hormigon-retirada-resina-epoxi-deteriorada/" },
+        ].map((item) => (
+          <a href={item.href} class="overflow-hidden rounded-xl border border-slate-200 transition hover:border-brand-500">
+            <img src={item.src} alt={item.alt} loading="lazy" decoding="async" class="aspect-[4/3] w-full object-cover" />
+            <p class="p-4 font-semibold text-brand-700">{item.title}</p>
+          </a>
+        ))}
+      </div>
+    </section>
+  )}
+
   <!-- SERVICIOS EN LA CIUDAD -->
   <section class="mx-auto max-w-7xl px-6 py-16">
     <h2 class="text-2xl font-bold tracking-tight text-slate-900">
-      Servicios de pulido en {city.name}
+      {city.slug === "lucena" ? "Otros servicios de tratamiento de pavimentos en Lucena" : `Servicios de pulido en ${city.name}`}
     </h2>
     <div class="mt-8 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
       {

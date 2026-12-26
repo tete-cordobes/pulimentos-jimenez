@@ -45,23 +45,35 @@ export const townsContent: CityContent[] = [
     province: "Córdoba",
     parentSlug: "cordoba",
     parentName: "Córdoba",
-    h1: "Pulido de suelos en Lucena",
-    metaTitle: "Pulido de suelos en Lucena | Pulimentos Jiménez",
+    h1: "Pulido y abrillantado de suelos en Lucena",
+    metaTitle: "Pulido y abrillantado de suelos en Lucena | Pulimentos Jiménez",
     metaDescription:
-      "Hormigón pulido en Lucena para naves del mueble y el frío industrial: soleras sin polvo que aguantan el tránsito. Epoxi, mármol y terrazo. Presupuesto gratis.",
+      "Pulido y abrillantado de mármol, terrazo y suelos de hormigón en Lucena. Resina epoxi y escaleras para viviendas, comercios y naves. Pide presupuesto.",
     intro: [
-      "Lucena es la capital industrial de la Subbética cordobesa, con una potente tradición en la fabricación de mueble y en el sector del frío industrial. Sus polígonos concentran naves de carpintería, almacenes y talleres donde el suelo trabaja duro: carretillas, cargas y limpiezas constantes. Para ese uso, el hormigón pulido es la solución que mejor rinde, porque se compacta, deja de soltar polvo y resiste el tránsito diario sin agrietarse.",
-      "Desde nuestra base en La Carlota llegamos a Lucena y toda la comarca sin que el desplazamiento encarezca el trabajo. Pulimos y sellamos soleras de nave, aplicamos resina epoxi en zonas de producción y almacén, y en viviendas y comercios del centro recuperamos el mármol y el terrazo con pulido y cristalizado. Maquinaria propia y acabados pensados para durar.",
+      "¿Buscas un pulidor de suelos en Lucena? En Pulimentos y aplicaciones Jiménez recuperamos pavimentos de viviendas, comunidades de propietarios, locales comerciales y naves industriales. Realizamos pulido diamantado, reparación de coqueras y abrillantado cristalizado de mármol y terrazo, además de pulido y tratamiento de hormigón.",
+      "Desde nuestra base en La Carlota atendemos Lucena y su comarca. Para las empresas del mueble, del frío industrial, almacenes y talleres, estudiamos el estado de la solera, el tránsito de mercancías y las necesidades de mantenimiento para proponer el tratamiento adecuado, desde densificado de hormigón hasta aplicación o retirada de resina epoxi. Trabajamos con maquinaria profesional propia.",
     ],
     nearby: ["Cabra", "Rute", "Aguilar de la Frontera", "Encinas Reales", "Benamejí", "Montilla"],
     faqs: [
       {
-        q: "¿Podéis pulir el suelo de una nave del mueble sin parar la producción?",
-        a: "Sí. Organizamos el trabajo por zonas o por fases para que la actividad no se detenga del todo, y ajustamos horarios cuando hace falta. Para naves industriales en Lucena hacemos una prueba gratuita in situ antes de presupuestar.",
+        q: "¿Podéis pulir y abrillantar el mármol o el terrazo de mi vivienda en Lucena?",
+        a: "Sí. Valoramos el desgaste, las rayaduras y el estado de las juntas y coqueras. Si el pavimento se puede recuperar, elegimos entre un abrillantado o un pulido diamantado seguido de cristalizado, según el material y su estado.",
+      },
+      {
+        q: "¿Cuánto cuesta pulir un suelo en Lucena?",
+        a: "El precio depende del material, los metros cuadrados, la accesibilidad y las reparaciones necesarias. Envíanos unas fotografías del pavimento y la superficie aproximada para solicitar un presupuesto sin compromiso.",
+      },
+      {
+        q: "¿Podéis pulir el suelo de una nave del mueble sin parar toda la producción?",
+        a: "Cuando las condiciones de la obra lo permiten, planificamos el tratamiento por zonas o fases para reducir la interrupción de la actividad. Para naves industriales podemos valorar una prueba gratuita in situ.",
       },
       {
         q: "¿El hormigón pulido aguanta el paso de carretillas y cargas pesadas?",
-        a: "Para eso está pensado. Al pulir y densificar la solera, la superficie gana dureza y resistencia a la abrasión, deja de soltar polvo y soporta el tránsito de carretillas y transpaletas propio de un almacén o taller.",
+        a: "El pulido y densificado puede mejorar la dureza superficial y la resistencia a la abrasión de las soleras de hormigón. Valoramos el estado de la base, las cargas, el tránsito y el acabado antes de recomendar el tratamiento.",
+      },
+      {
+        q: "¿Aplicáis resina epoxi y pulís escaleras en Lucena?",
+        a: "Sí. Ofrecemos aplicación de pavimentos de resina epoxi en locales, garajes y naves, además de restauración y abrillantado de escaleras de mármol o terrazo. Cada tratamiento se presupuesta según sus necesidades.",
       },
     ],
   },
