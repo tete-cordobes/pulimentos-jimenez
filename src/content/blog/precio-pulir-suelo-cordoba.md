@@ -16,7 +16,7 @@ draft: false
 | Abrillantado de mármol y terrazo | 3–6 € |
 | Pulido y abrillantado de terrazo | 7–12 € |
 | Pulido y abrillantado de mármol | 8–15 € |
-| Pulido de hormigón | 10–25 € |
+| Pulido de hormigón | 10–16 € |
 | Restauración de pavimentos deteriorados | Según valoración |
 
 Los precios son orientativos, no presupuestos cerrados. La superficie, accesibilidad, reparaciones, acabado e impuestos aplicables deben concretarse en cada presupuesto.
